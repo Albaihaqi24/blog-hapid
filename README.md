@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="public/images/icons/icon-192x192-removebg-preview.png" height="48" alt="Cakrawala Times Logo">
+  <img src="public/images/icons/icon-192x192-removebg-preview.png" height="48" alt="Paquito Pagi Logo">
   <br>
-  <strong>Cakrawala Times</strong>
+  <strong>Paquito Pagi</strong>
 </p>
 
 <p align="center">
