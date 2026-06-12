@@ -1,6 +1,6 @@
 @extends('frontend.layout')
 
-@section('title', 'Kebijakan Privasi - Cakrawala Times')
+@section('title', 'Kebijakan Privasi - Paquito Pagi')
 
 @section('content')
 <div class="container py-5">
@@ -9,7 +9,7 @@
         <p class="text-muted mb-4">Pembaruan Terakhir: {{ date('d M Y') }}</p>
 
         <div style="font-size: 1rem; line-height: 1.8; color: var(--text-main);">
-            <p>Selamat datang di <strong>Cakrawala Times</strong>. Kami menghargai privasi Anda dan berkomitmen untuk melindungi data pribadi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi saat Anda mengunjungi situs web kami.</p>
+            <p>Selamat datang di <strong>Paquito Pagi</strong>. Kami menghargai privasi Anda dan berkomitmen untuk melindungi data pribadi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi saat Anda mengunjungi situs web kami.</p>
 
             <h4 class="fw-bold mt-4 mb-3" style="color: var(--text-main);">1. Informasi yang Kami Kumpulkan</h4>
             <p>Kami dapat mengumpulkan informasi non-pribadi seperti jenis peramban (browser), alamat IP, dan data analitik kunjungan secara anonim menggunakan *cookies* untuk meningkatkan pengalaman pengguna.</p>

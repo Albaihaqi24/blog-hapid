@@ -1,6 +1,6 @@
 @extends('frontend.layout')
 
-@section('title', isset($kategoriAktif) ? 'Kategori: ' . $kategoriAktif->nama_kategori : 'Beranda - Cakrawala Times')
+@section('title', isset($kategoriAktif) ? 'Kategori: ' . $kategoriAktif->nama_kategori : 'Beranda - Paquito Pagi')
 
 @push('styles')
 <style>

@@ -1,6 +1,6 @@
 @extends('frontend.layout')
 
-@section('title', 'Kontak - Cakrawala Times')
+@section('title', 'Kontak - Paquito Pagi')
 
 @section('content')
 <div class="container py-5">

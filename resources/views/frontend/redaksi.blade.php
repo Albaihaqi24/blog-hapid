@@ -1,13 +1,13 @@
 @extends('frontend.layout')
 
-@section('title', 'Susunan Redaksi - Cakrawala Times')
+@section('title', 'Susunan Redaksi - Paquito Pagi')
 
 @section('content')
 <div class="container py-5">
     <div class="mb-5 text-center">
         <h1 class="fw-bold" style="color: var(--text-main); letter-spacing: -0.5px;">Susunan Redaksi</h1>
         <p class="text-muted fs-5 mt-2" style="max-width: 600px; margin: 0 auto;">
-            Mengenal lebih dekat para jurnalis independen di balik layar Cakrawala Times.
+            Mengenal lebih dekat para jurnalis independen di balik layar Paquito Pagi.
         </p>
     </div>
 

@@ -1,6 +1,6 @@
 @extends('frontend.layout')
 
-@section('title', __('Anda Sedang Offline') . ' - Cakrawala Times')
+@section('title', __('Anda Sedang Offline') . ' - Paquito Pagi')
 
 @push('styles')
 <style>

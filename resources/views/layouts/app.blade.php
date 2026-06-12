@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Cakrawala Times Admin')</title>
+    <title>@yield('title', 'Paquito Pagi Admin')</title>
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -188,7 +188,7 @@
             <a class="navbar-brand" href="{{ route('dashboard') }}">
                 <!-- Optional: Use a material icon here -->
                 <span class="material-icons-outlined align-middle me-2" style="color: #0b57d0;">language</span>
-                Cakrawala Times
+                Paquito Pagi
             </a>
             <div class="d-flex align-items-center">
                 <span class="me-4 fw-medium" style="color: #444746;">{{ Auth::user()->nama_lengkap }}</span>

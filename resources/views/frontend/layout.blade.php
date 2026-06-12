@@ -12,7 +12,7 @@
     <link rel="apple-touch-icon" href="{{ asset('images/icons/icon-192x192.png') }}">
     <link rel="icon" type="image/png" href="{{ asset('images/icons/icon-192x192-removebg-preview.png') }}">
     
-    <title>@yield('title', 'Cakrawala Times - Portal Berita Modern')</title>
+    <title>@yield('title', 'Paquito Pagi - Portal Berita Modern')</title>
     <!-- Google Fonts: Inter & Lora -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -247,8 +247,8 @@
     <nav class="navbar navbar-expand-lg">
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="{{ route('home') }}">
-                <img src="{{ asset('images/icons/icon-192x192-removebg-preview.png') }}" class="me-2" style="height: 32px; width: auto;" alt="Logo Cakrawala Times">
-                Cakrawala Times
+                <img src="{{ asset('images/icons/icon-192x192-removebg-preview.png') }}" class="me-2" style="height: 32px; width: auto;" alt="Logo Paquito Pagi">
+                Paquito Pagi
             </a>
             <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="material-icons-outlined" style="color: var(--text-main);">menu</span>
@@ -362,8 +362,8 @@
                 <!-- Kolom 1: Brand & Deskripsi -->
                 <div class="col-lg-4 col-md-6">
                     <a href="{{ route('home') }}" class="footer-brand d-flex align-items-center mb-3">
-                        <img src="{{ asset('images/icons/icon-192x192-removebg-preview.png') }}" class="me-2" style="height: 36px; width: auto;" alt="Logo Cakrawala Times">
-                        Cakrawala Times
+                        <img src="{{ asset('images/icons/icon-192x192-removebg-preview.png') }}" class="me-2" style="height: 36px; width: auto;" alt="Logo Paquito Pagi">
+                        Paquito Pagi
                     </a>
                     <p style="line-height: 1.8; margin-bottom: 24px;">Portal berita independen terdepan yang menyajikan jurnalisme berkualitas, tajam, berimbang, dan berstandar global untuk mencerahkan wawasan Anda.</p>
                     <div class="d-flex align-items-center">

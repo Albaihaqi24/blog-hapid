@@ -1,6 +1,6 @@
 @extends('frontend.layout')
 
-@section('title', 'Hasil Pencarian: ' . $keyword . ' - Cakrawala Times')
+@section('title', 'Hasil Pencarian: ' . $keyword . ' - Paquito Pagi')
 
 @push('styles')
 <style>

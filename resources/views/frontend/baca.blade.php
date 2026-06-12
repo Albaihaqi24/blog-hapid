@@ -1,6 +1,6 @@
 @extends('frontend.layout')
 
-@section('title', $artikel->judul . ' - Cakrawala Times')
+@section('title', $artikel->judul . ' - Paquito Pagi')
 
 @section('meta')
 @php

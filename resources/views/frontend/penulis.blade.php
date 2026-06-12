@@ -1,6 +1,6 @@
 @extends('frontend.layout')
 
-@section('title', 'Profil Jurnalis: ' . $penulis->nama_lengkap . ' - Cakrawala Times')
+@section('title', 'Profil Jurnalis: ' . $penulis->nama_lengkap . ' - Paquito Pagi')
 
 @push('styles')
 <style>

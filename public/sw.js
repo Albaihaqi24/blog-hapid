@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cakrawala-cache-v1';
+const CACHE_NAME = 'paquito-cache-v1';
 const STATIC_ASSETS = [
     '/offline', // Route fallback offline
     '/images/icons/icon-192x192.png',
